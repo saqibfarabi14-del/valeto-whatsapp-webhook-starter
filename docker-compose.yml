@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: valeto
+      POSTGRES_PASSWORD: valeto
+      POSTGRES_DB: valeto
+    volumes:
+      - ./schema.sql:/docker-entrypoint-initdb.d/schema.sql:ro
+  worker:
+    build: .
+    env_file: .env
+    depends_on:
+      - postgres

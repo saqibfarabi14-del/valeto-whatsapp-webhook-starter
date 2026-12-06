@@ -1,0 +1,52 @@
+{
+  "name": "Valeto 2-Node WhatsApp Intake (Zero Retry Duplicates)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "valeto-whatsapp-intake",
+        "responseMode": "onReceived",
+        "responseCode": 200
+      },
+      "id": "1",
+      "name": "Meta Webhook (Immediate 200)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        240,
+        300
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "={{$env.VALETO_WORKER_URL}}/ingest",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{$json}}"
+      },
+      "id": "2",
+      "name": "Forward to Valeto Dedupe Worker",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [
+        520,
+        300
+      ]
+    }
+  ],
+  "connections": {
+    "Meta Webhook (Immediate 200)": {
+      "main": [
+        [
+          {
+            "node": "Forward to Valeto Dedupe Worker",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false
+}
