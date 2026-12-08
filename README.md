@@ -1,3 +1,5 @@
+<img src="assets/valeto-logo-mark.svg" alt="Valeto" width="88" height="88">
+
 # Valeto WhatsApp Webhook Starter
 
 A Python reference implementation for Meta WhatsApp Cloud API signature checking, message-ID deduplication, and calendar-slot locks. The worker uses SQLite for local examples; it is not a running webhook service.
