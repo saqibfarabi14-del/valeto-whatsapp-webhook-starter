@@ -28,6 +28,17 @@ The container runs the test suite and exits. It does not listen on a network por
 
 ## Valeto
 
+See it take a real booking first: [40-second walkthrough at SOL, Dhaka](https://youtu.be/OmDDvfitgnw).
+
+This repo shows the three parts most WhatsApp booking bots get wrong. If you would rather have them running than build them, here is how the free starter compares with the paid kits.
+
+| | Free starter (this repo) | Turnkey kits on [Whop](https://whop.com/valeto) |
+|---|---|---|
+| Price | Free, MIT | $39 Review Booster, $49 Speed-to-Lead, $99 Complete Bundle |
+| What you get | Reference code and tests: signature check, message-ID dedupe, slot locks | Docker gateway plus n8n and Make blueprints |
+| Live webhook service | Not included (see above) | Part of the kit gateway |
+| Setup | You build and host the rest | Optional done-for-you 48h install ($399) |
+
 - [Valeto website](https://valeto.app)
 - [Valeto storefront on Whop](https://whop.com/valeto)
 
