@@ -36,7 +36,6 @@ This repo shows the three parts most WhatsApp booking bots get wrong. If you wou
 |---|---|---|
 | Price | Free, MIT | $39 Review Booster, $49 Speed-to-Lead, $99 Complete Bundle |
 | What you get | Reference code and tests: signature check, message-ID dedupe, slot locks | Docker gateway plus n8n and Make blueprints |
-| Live webhook service | Not included (see above) | Part of the kit gateway |
 | Setup | You build and host the rest | Optional done-for-you 48h install ($399) |
 
 - [Valeto website](https://valeto.app)
